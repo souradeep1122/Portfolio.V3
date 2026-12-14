@@ -1,0 +1,67 @@
+/* ==========================================================================
+   Editorial Portfolio — Design Tokens
+   Themeable foundation for colors, typography, spacing, radii, and motion.
+   ========================================================================== */
+
+:root {
+  /* Design System Tokens (Primary: #013E37 · Secondary: #FFEFB4) */
+  --token-x5qMuoOnZ: #013E37;
+  --token-lQBAWDLlY: #055249;
+  --token-KIEFOFHiy: #FFEFB4;
+  --token-DIClcwZ5W: #FFEFB4b3;
+  --token-dAUoxJoiT: #013E37b8;
+  --token-rb0fpAOnX: #FFEFB429;
+
+  /* Semantic Palette */
+  --color-bg: var(--token-x5qMuoOnZ);
+  --color-surface: var(--token-lQBAWDLlY);
+  --color-ink: var(--token-KIEFOFHiy);
+  --color-muted: var(--token-DIClcwZ5W);
+  --color-accent: #0A7A6C;
+  --color-accent-hover: #075E53;
+  --color-border: var(--token-rb0fpAOnX);
+  --color-border-strong: rgba(255, 239, 180, 0.35);
+
+  --color-dark: var(--token-x5qMuoOnZ);
+  --color-oxblood: var(--token-x5qMuoOnZ);
+  --color-oxblood-mid: var(--token-lQBAWDLlY);
+  --color-oxblood-deep: var(--token-x5qMuoOnZ);
+  --color-cream: var(--token-KIEFOFHiy);
+  --color-cream-soft: var(--token-KIEFOFHiy);
+  --color-cream-muted: var(--token-DIClcwZ5W);
+  --color-border-light: var(--token-rb0fpAOnX);
+
+  /* Typography */
+  --font-wordmark: 'Barlow Condensed', sans-serif;
+  --font-display: 'Barlow Condensed', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Type Scale */
+  --text-wordmark: clamp(58px, 18.5vw, 310px);
+  --text-h1: clamp(44px, 7.5vw, 112px);
+  --text-h2: clamp(32px, 5vw, 72px);
+  --text-h3: clamp(22px, 2.5vw, 36px);
+  --text-body: clamp(16px, 1.1vw, 18px);
+  --text-meta: 12px;
+
+  /* Spacing & Layout */
+  --container-max: 1440px;
+  --pad-mobile: 24px;
+  --pad-tablet: 40px;
+  --pad-desktop: 64px;
+  --section-y-mobile: 72px;
+  --section-y-desktop: 136px;
+
+  /* Radii */
+  --radius-editorial: 4px;
+  --radius-card: 16px;
+  --radius-pill: 9999px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 240ms;
+  --duration-base: 450ms;
+  --duration-slow: 750ms;
+}
